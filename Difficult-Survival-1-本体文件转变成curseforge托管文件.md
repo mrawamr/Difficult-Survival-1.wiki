@@ -1,0 +1,1 @@
+Difficult-Survival-1本体文件转变成curseforge托管文件，每个版本的文件均会放在英文版日志中如：Alpha 1.1
